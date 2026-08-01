@@ -1,0 +1,38 @@
+name: ledger_ai
+description: "Ledger AI - an AI-first personal finance and expense tracker."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  camera: ^0.12.0+2
+  csv: ^8.0.0
+  excel: ^4.0.6
+  file_selector: ^1.1.0
+  fl_chart: ^1.2.0
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  go_router: ^17.3.0
+  google_generative_ai: ^0.4.7
+  google_mlkit_text_recognition: ^0.16.0
+  hive_ce: ^2.19.3
+  hive_ce_flutter: ^2.3.4
+  image_picker: ^1.2.3
+  intl: ^0.20.3
+  path_provider: ^2.1.6
+  pdf: ^3.12.0
+  permission_handler: ^13.0.0
+  share_plus: ^13.3.0
+  speech_to_text: ^7.4.0
+  uuid: ^4.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
